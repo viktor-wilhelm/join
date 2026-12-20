@@ -45,7 +45,7 @@ async function getUserProfile(email) {
 /**
  * Derives a display name from an email address, used when the user has no database record.
  * Drops the "+tag" and the domain, strips digits and capitalizes each word,
- * e.g. "wilhelm.viktor78+join@gmail.com" becomes "Wilhelm Viktor".
+ * e.g. "jane.doe+join@example.com" becomes "Jane Doe".
  *
  * @param {string} email - The user's email address.
  * @return {string} The derived name, or "User" if nothing usable is left.

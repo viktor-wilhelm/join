@@ -5,7 +5,7 @@
   
   ### A lightweight and collaborative planning tool for software development teams
   
-  [![Live Demo](https://img.shields.io/badge/demo-live-green.svg)](https://join.viktor-wilhelm.de)
+  [![Live Demo](https://img.shields.io/badge/demo-live-green.svg)](https://join.wilhelm-global.com)
   [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue.svg)](https://github.com/viktor-wilhelm/join)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-viktor--wilhelm-0077B5.svg?logo=linkedin)](https://www.linkedin.com/in/viktor-wilhelm)
 </div>
@@ -14,7 +14,7 @@
 
 ## 🌐 Live Demo
 
-### 👉 [https://join.viktor-wilhelm.de/](https://join.viktor-wilhelm.de/)
+### 👉 [https://join.wilhelm-global.com/](https://join.wilhelm-global.com/)
 
 💡 Tip: Ctrl + Click → open Live Demo in a new tab
 
@@ -172,7 +172,6 @@ Whether you're working solo or collaborating with a team, Join provides all the 
 join-app/
 ├── index.html                 # Login/Signup page (entry point)
 ├── style.css                  # Global styles
-├── package.json               # Project dependencies
 │
 ├── assets/
 │   ├── fonts/                 # Custom fonts
@@ -320,7 +319,7 @@ The UI follows the Figma design specifications with:
 
 ## 📝 License
 
-**ISC License** - See package.json for details.
+**ISC License**
 
 This project is part of a training program and is intended for educational purposes.
 
@@ -330,7 +329,7 @@ This project is part of a training program and is intended for educational purpo
 
 **Viktor Wilhelm**
 
-- Email: [hello@viktor-wilhelm.de](mailto:hello@viktor-wilhelm.de)
+- Email: [contact@wilhelm-global.com](mailto:contact@wilhelm-global.com)
 - GitHub: [viktor-wilhelm](https://github.com/viktor-wilhelm)
 - LinkedIn: [viktor-wilhelm](https://www.linkedin.com/in/viktor-wilhelm)
 
