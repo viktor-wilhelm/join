@@ -1,0 +1,5 @@
+wrangler.jsonc
+.assetsignore
+README.md
+database.rules.json
+firebase.json
