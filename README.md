@@ -133,7 +133,7 @@ To use your own Firebase project, replace the values in `config/firebase.config.
 ## 📁 Project Structure
 
 ```
-join-app/
+join/
 ├── index.html                 # Login/Signup page (entry point)
 ├── style.css                  # Global styles
 │
