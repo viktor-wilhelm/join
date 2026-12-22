@@ -114,6 +114,7 @@ Whether you're working solo or collaborating with a team, Join provides all the 
 
 - A modern web browser (Chrome, Firefox, Safari, or Edge)
 - A local static server (e.g. Python 3 or VS Code Live Server)
+- A Firebase account (optional, if you want to configure your own backend)
 
 ### Installation
 
@@ -125,7 +126,11 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`. No build step or dependencies are required.
 
-To use your own Firebase project, replace the values in `config/firebase.config.js`
+Alternatively, open the project folder in VS Code, right-click `index.html` and choose
+"Open with Live Server".
+
+To use your own Firebase project, create one in the
+[Firebase Console](https://console.firebase.google.com/) and replace the values in `config/firebase.config.js`
 (see `config/firebase.config.js.example` for the format).
 
 ---
