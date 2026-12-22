@@ -112,57 +112,21 @@ Whether you're working solo or collaborating with a team, Join provides all the 
 
 ### Prerequisites
 
-- Node.js (v14 or higher)
-- npm (v6 or higher)
 - A modern web browser (Chrome, Firefox, Safari, or Edge)
-- Firebase account (for backend setup)
+- A local static server (e.g. Python 3 or VS Code Live Server)
 
 ### Installation
 
-1. **Clone the repository**
+```bash
+git clone https://github.com/viktor-wilhelm/join.git
+cd join
+python3 -m http.server 8000
+```
 
-   ```bash
-   git clone https://github.com/viktor-wilhelm/join.git
-   cd join/join-app
-   ```
+Then open `http://localhost:8000`. No build step or dependencies are required.
 
-2. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-3. **Configure Firebase**
-
-   Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
-
-   Copy the example config file:
-
-   ```bash
-   cp config/firebase.config.js.example config/firebase.config.js
-   ```
-
-   Update `config/firebase.config.js` with your Firebase credentials:
-
-   ```javascript
-   export const firebaseConfig = {
-     apiKey: "YOUR_API_KEY",
-     authDomain: "YOUR_AUTH_DOMAIN",
-     databaseURL: "YOUR_DATABASE_URL",
-     projectId: "YOUR_PROJECT_ID",
-     storageBucket: "YOUR_STORAGE_BUCKET",
-     messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-     appId: "YOUR_APP_ID",
-   };
-   ```
-
-4. **Start the development server**
-
-   ```bash
-   npm run dev
-   ```
-
-   The application will open automatically at `http://localhost:5500`
+To use your own Firebase project, replace the values in `config/firebase.config.js`
+(see `config/firebase.config.js.example` for the format).
 
 ---
 
@@ -372,14 +336,6 @@ _Manage your contacts and assign them to tasks_
 </div>
 
 _Fully responsive design works on all devices_
-
-> **Note:** To add screenshots, create a folder `assets/screenshots/` and add your images there. Recommended screenshot names:
->
-> - `dashboard.png` - Summary/Dashboard view
-> - `board.png` - Kanban board with tasks
-> - `task-detail.png` - Task detail overlay
-> - `contacts.png` - Contact list view
-> - `mobile-board.png` - Mobile board view
 
 ---
 
